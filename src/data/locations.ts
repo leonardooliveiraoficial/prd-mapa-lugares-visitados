@@ -39,6 +39,7 @@ export const locations = [
   { cidade: "Corumbau", estado: "BA", pais: "Brasil", lat: -16.898, lng: -39.117 },
   { cidade: "Porto Seguro", estado: "BA", pais: "Brasil", lat: -16.450, lng: -39.065 },
   { cidade: "Itaoca", estado: "ES", pais: "Brasil", lat: -20.909, lng: -40.782 },
+  { cidade: "São Paulo", estado: "SP", pais: "Brasil", lat: -23.547, lng: -46.636 },
 
 
   // Fora do Brasil
