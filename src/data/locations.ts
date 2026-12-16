@@ -34,6 +34,12 @@ export const locations = [
   { cidade: "Bombinhas", estado: "SC", pais: "Brasil", lat: -27.1444, lng: -48.5177 },
   { cidade: "Formosa", estado: "GO", pais: "Brasil", lat: -15.538, lng: -47.337 },
   { cidade: "Rio de Janeiro", estado: "RJ", pais: "Brasil", lat: -22.9068, lng: -43.1729 },
+  { cidade: "Prado", estado: "BA", pais: "Brasil", lat: -17.3364, lng: -39.2227 },
+  { cidade: "Cumuruxatiba", estado: "BA", pais: "Brasil", lat: -17.104, lng: -39.181 },
+  { cidade: "Corumbau", estado: "BA", pais: "Brasil", lat: -16.898, lng: -39.117 },
+  { cidade: "Porto Seguro", estado: "BA", pais: "Brasil", lat: -16.450, lng: -39.065 },
+  { cidade: "Itaoca", estado: "ES", pais: "Brasil", lat: -20.909, lng: -40.782 },
+
 
   // Fora do Brasil
   { cidade: "Ciudad del Este", estado: "PR", pais: "Paraguai", lat: -25.5167, lng: -54.6167 },
